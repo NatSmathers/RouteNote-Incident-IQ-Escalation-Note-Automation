@@ -1,82 +1,70 @@
 {
   ";esc-cst-ipad-cracked-screen": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nOn-Site Verification Completed:\n- Inspected physical glass crack/impact damage and documented condition\n- Verified device powers on and staged unit for CST pickup/depot\n\nAction Requested:\nPlease replace cracked iPad glass/screen assembly."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- iPad display glass is cracked/shattered and requires screen replacement.\n\nOn-site Verification Completed:\n- Inspected front glass and frame for impact damage or sharp glass edges\n- Verified device powers on and charges normally\n- Confirmed damage requires hardware screen replacement\n- Verified device powers on and staged unit for CST pickup/depot"
   },
   ";esc-cst-ipad-digitizer-screen": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nOn-Site Verification Completed:\n- Removed protective case and cleaned screen surface\n- Attempted force restart; verified touch/digitizer remains unresponsive or ghost-touching\n- Staged unit for CST pickup/depot\n\nAction Requested:\nPlease inspect and replace defective iPad digitizer/display assembly."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- iPad touch digitizer/display is unresponsive, ghost-touching, or failing to render properly.\n\nOn-site Verification Completed:\n- Performed hard restart and removed screen protector/case to rule out interference\n- Tested touch input across all quadrants of the display\n- Verified issue persists across lock screen and apps (hardware digitizer/LCD fault)\n- Verified device powers on and staged unit for CST pickup/depot"
   },
   ";esc-cst-ipad-button": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nOn-Site Verification Completed:\n- Removed protective case and inspected Home/Power/Volume button for debris or sticking\n- Verified physical button failure persists after force restart\n- Enabled AssistiveTouch temporarily if needed and staged unit for repair\n\nAction Requested:\nPlease inspect and repair defective physical button on iPad."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- iPad physical button (Home, Top/Power, or Volume) is stuck, depressed, or unresponsive.\n\nOn-site Verification Completed:\n- Removed protective case and inspected button housing for external obstruction\n- Tested tactile click and OS response across multiple presses\n- Confirmed hardware button/switch failure\n- Verified device powers on and staged unit for CST pickup/depot"
   },
   ";esc-cst-ipad-keyboard": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nOn-Site Verification Completed:\n- Cleaned Smart Connector pins / verified Bluetooth pairing and battery charge\n- Tested keyboard folio on a known-good iPad (confirmed keyboard hardware fault)\n\nAction Requested:\nPlease repair or replace defective iPad keyboard/folio."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- iPad keyboard case / Smart Connector keyboard has unresponsive keys, missing keycaps, or connection failure.\n\nOn-site Verification Completed:\n- Cleaned Smart Connector contacts on both iPad and keyboard case\n- Reseated iPad in case and tested typing across multiple applications\n- Tested iPad with a known-good keyboard to isolate fault to the keyboard accessory\n- Staged unit for CST pickup/depot"
+  },
+  ";esc-cst-ipad-chargingport": {
+    "target_queue": "CST (Computer Support Technician)",
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- iPad Lightning/USB-C charging port hardware fault (loose port connection or foreign object/debris jammed inside port).\n\nOn-site Verification Completed:\n- Inspected charging port visually for bent pins, internal looseness, or lodged debris\n- Tested charging with multiple known-good Apple power adapters and Lightning/USB-C cables\n- Verified issue is isolated to the iPad charging port (not the charger, cable, or wall outlet)\n- Confirmed device requires hardware repair/port service\n- Verified device powers on and staged unit for CST pickup/depot"
   },
   ";esc-cst-laptop-screen": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / User: [ENTER ROOM / USER]\n\nOn-Site Verification Completed:\n- Connected laptop to external monitor (confirmed GPU/OS boots normally)\n- Inspected LCD panel, hinges, and bezel for physical damage\n- Issued loaner device if applicable (Loaner Asset: [N/A or ASSET #])\n\nAction Requested:\nPlease replace/repair damaged laptop LCD display assembly."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Laptop LCD panel is cracked, flickering, dim, or displaying no video.\n\nOn-site Verification Completed:\n- Confirmed laptop powers on (fan/keyboard LEDs active) and tested external monitor output\n- Checked display hinge alignment and lid-close behavior\n- Verified fault is isolated to the internal LCD panel or display cable\n- Verified device powers on and staged unit for CST pickup/depot"
   },
   ";esc-cst-laptop-keyboard": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / User: [ENTER ROOM / USER]\n\nOn-Site Verification Completed:\n- Rebooted system and tested external USB keyboard (OS input works properly)\n- Inspected built-in keyboard for missing keycaps, liquid damage, or ribbon fault\n\nAction Requested:\nPlease repair or replace defective internal laptop keyboard."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Built-in laptop keyboard has missing keycaps, stuck keys, or non-functioning key rows.\n\nOn-site Verification Completed:\n- Rebooted device and tested key input in Windows login and Notepad\n- Verified external USB keyboard works normally (confirming OS/driver health)\n- Confirmed physical keyboard hardware replacement is required\n- Verified device powers on and staged unit for CST pickup/depot"
   },
   ";esc-cst-projectorbulb": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nProjector Asset Tag / Serial: {asset_id} / {serial_num}\nRoom #: [ENTER ROOM #]\n\nOn-Site Verification Completed:\n- Verified power outlet, power cable seating, and lamp indicator LED status\n- Power-cycled projector and checked air filter cleanliness\n- Confirmed lamp hours exceeded / bulb failure\n\nAction Requested:\nPlease replace projector lamp/bulb and reset lamp timer."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Classroom projector lamp/bulb is burned out, dim, or displaying a lamp warning indicator.\n\nOn-site Verification Completed:\n- Verified projector power outlet, power cable, and source input connections\n- Checked projector status/lamp LED indicator codes and filter vents\n- Confirmed lamp hours exceeded / bulb failure requiring replacement\n- Verified projector powers on and staged unit/room access for CST service"
   },
   ";esc-cst-printer": {
     "target_queue": "CST (Computer Support Technician)",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: CST\nPrinter Asset Tag / Serial: {asset_id} / {serial_num}\nRoom / Location: [ENTER ROOM]\n\nOn-Site Verification Completed:\n- Verified power, network link light, and static IP ping reachability\n- Checked paper trays, cleared jams, and inspected toner/drum levels\n- Restarted printer and tested print queue\n\nAction Requested:\nHardware/fuser/roller fault on printer; please dispatch CST for physical service."
+    "note": "Target Queue: CST (Computer Support Technician)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Campus/classroom printer hardware error, recurring paper jam, or print quality failure.\n\nOn-site Verification Completed:\n- Cleared accessible paper paths, reseated trays, and power-cycled printer\n- Checked toner/drum levels and verified network/USB link status\n- Printed configuration/test page; confirmed internal hardware/fuser/roller fault\n- Verified device powers on and staged unit for CST pickup/on-site service"
   },
   ";esc-hd-accountaccess": {
-    "target_queue": "Help Desk",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Help Desk\nWorkstation Asset Tag / Serial: {asset_id} / {serial_num}\nAffected User (Name / ID): [ENTER USER NAME / ID]\n\nOn-Site Verification Completed:\n- Verified user identity and confirmed site-level workstation/network connectivity\n- Confirmed issue is account/group permission scope rather than local device fault\n\nAction Requested:\nPlease review and provision required account/security group access for user."
+    "target_queue": "HD (Help Desk)",
+    "note": "Target Queue: HD (Help Desk)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Staff/student district account access issue, missing group permissions, or provisioning error.\n\nOn-site Verification Completed:\n- Verified user ID/username and confirmed network connectivity on workstation\n- Tested login on a known-good campus device to rule out local profile corruption\n- Confirmed account permissions/provisioning require district Help Desk adjustment\n- Verified device powers on and documented user details for Help Desk review"
   },
   ";esc-hd-email": {
-    "target_queue": "Help Desk",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Help Desk\nWorkstation Asset Tag / Serial: {asset_id} / {serial_num}\nAffected User (Name / Email): [ENTER USER NAME / EMAIL]\n\nOn-Site Verification Completed:\n- Verified internet connectivity and tested both desktop client and webmail\n- Confirmed issue is mailbox/licensing/routing related rather than local client configuration\n\nAction Requested:\nPlease investigate mailbox/email delivery or licensing issue for user."
+    "target_queue": "HD (Help Desk)",
+    "note": "Target Queue: HD (Help Desk)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- District email mailbox, webmail login, or mail routing/distribution list issue.\n\nOn-site Verification Completed:\n- Tested both Outlook desktop client and webmail access on a known-good browser\n- Verified internet connectivity and cleared cached browser session\n- Confirmed issue is account/exchange-side rather than local client configuration\n- Verified device powers on and documented user details for Help Desk review"
   },
   ";esc-hd-password": {
-    "target_queue": "Help Desk",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Help Desk\nWorkstation Asset Tag / Serial: {asset_id} / {serial_num}\nAffected User (Name / ID): [ENTER USER NAME / ID]\n\nOn-Site Verification Completed:\n- Verified user identity in person on campus\n- Confirmed Caps Lock/keyboard layout and tested login across multiple devices\n\nAction Requested:\nPlease assist with account unlock / district password reset."
+    "target_queue": "HD (Help Desk)",
+    "note": "Target Queue: HD (Help Desk)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- District account password reset or credential synchronization failure.\n\nOn-site Verification Completed:\n- Verified user identity on site and confirmed Caps Lock / keyboard layout accuracy\n- Tested login across multiple campus devices\n- Confirmed account requires district Help Desk password reset/sync\n- Verified device powers on and documented user details for Help Desk review"
   },
   ";esc-hd-softwareaccess": {
-    "target_queue": "Help Desk",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Help Desk\nDevice Asset Tag / Serial: {asset_id} / {serial_num}\nAffected User / Application: [ENTER USER NAME & SOFTWARE]\n\nOn-Site Verification Completed:\n- Verified device is online, domain/MDM synced, and browser cache cleared\n- Confirmed application requires district-level roster/license assignment\n\nAction Requested:\nPlease verify user licensing/rostering access for the software listed above."
+    "target_queue": "HD (Help Desk)",
+    "note": "Target Queue: HD (Help Desk)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- District instructional/administrative application licensing, SSO portal, or software entitlement failure.\n\nOn-site Verification Completed:\n- Verified browser/client compatibility and cleared cached SSO session\n- Tested launch on a known-good campus workstation\n- Confirmed error indicates missing district license/rosters/entitlement\n- Verified device powers on and documented user details for Help Desk review"
   },
   ";esc-net-ipad-wifi": {
-    "target_queue": "Network / Infrastructure",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Network / Infrastructure\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Nearest AP: [ENTER ROOM / AP]\n\nOn-Site Verification Completed:\n- Toggled Wi-Fi, forgot/re-joined district SSID, and ran Network Settings Reset\n- Verified iPad connects properly in other areas of campus (device Wi-Fi radio healthy)\n- Confirmed multiple devices in this room experience drops/authentication failures\n\nAction Requested:\nPlease check Access Point health, channel/RF coverage, or RADIUS/VLAN auth in this room."
+    "target_queue": "NET (NetOps/LAN Coordinator)",
+    "note": "Target Queue: NetOps (LAN Coordinator)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- iPad unable to associate with campus Wi-Fi, failing DHCP lease, or dropping wireless connectivity.\n\nOn-site Verification Completed:\n- Toggled Wi-Fi, forgot/rejoined SSID, and verified date/time and MDM profile status\n- Tested device in multiple classrooms/AP coverage zones\n- Confirmed other devices in the same area exhibit wireless/DHCP anomalies or auth failure\n- Verified device powers on and staged unit/details for NetOps/LAN Coordinator review"
   },
   ";esc-net-laptop-wifi": {
-    "target_queue": "Network / Infrastructure",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Network / Infrastructure\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Nearest AP: [ENTER ROOM / AP]\n\nOn-Site Verification Completed:\n- Verified wireless adapter is enabled, updated/restarted NIC, and flushed DNS/DHCP\n- Tested laptop in another wing (connects normally; local NIC/driver confirmed working)\n- Checked IP configuration (APIPA / DHCP timeout observed in affected room)\n\nAction Requested:\nPlease check Access Point status, DHCP scope, or wireless controller logs for this location."
+    "target_queue": "NET (NetOps/LAN Coordinator)",
+    "note": "Target Queue: NetOps (LAN Coordinator)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Laptop failing wireless authentication, certificate validation, or VLAN/IP assignment on campus Wi-Fi.\n\nOn-site Verification Completed:\n- Ran ipconfig /release & /renew, flushed DNS, and verified wireless adapter drivers\n- Tested connection across multiple access points on campus\n- Confirmed device is failing 802.1X/RADIUS authentication or DHCP assignment\n- Verified device powers on and staged unit/details for NetOps/LAN Coordinator review"
   },
   ";esc-net-walljackdrop": {
-    "target_queue": "Network / Infrastructure",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Network / Infrastructure\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Wall Jack Label: [ENTER ROOM & JACK #]\n\nOn-Site Verification Completed:\n- Tested endpoint with known-good Cat6 patch cable\n- Connected endpoint to adjacent working wall jack (confirmed endpoint NIC is healthy)\n- Inspected physical wall faceplate/keystone and confirmed link LEDs remain dark\n\nAction Requested:\nPlease verify switch port status, patching, and VLAN assignment in the IDF for this drop."
+    "target_queue": "NET (NetOps/LAN Coordinator)",
+    "note": "Target Queue: NetOps (LAN Coordinator)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Classroom/office Ethernet wall drop has no link light or is unpatched/disabled.\n\nOn-site Verification Completed:\n- Tested wall drop using multiple known-good patch cables and verified client NIC functionality\n- Recorded wall jack faceplate label and confirmed no link activity on connected device\n- Verified issue is upstream at the IDF/MDF switch port or horizontal cabling\n- Verified endpoint powers on and staged jack/location details for NetOps/LAN Coordinator"
   },
   ";esc-net-serverdown": {
-    "target_queue": "Network / Infrastructure",
-    "visibility": "Internal Only (Requestor OFF)",
-    "note": "Target Queue: Network / Infrastructure\nAffected Hardware Asset / Serial: {asset_id} / {serial_num}\nSite / MDF / IDF Location: Griffin Elementary — [ENTER MDF / IDF / SERVICE]\n\nOn-Site Verification Completed:\n- Verified power/UPS status in MDF/IDF and checked physical link/status LEDs\n- Confirmed issue affects multiple rooms/campus-wide connectivity (not isolated to single endpoint)\n- Tested local ping/gateway reachability from technician workstation\n\nAction Requested:\nImmediate infrastructure check requested for site server/switch/uplink outage."
+    "target_queue": "NET (NetOps/LAN Coordinator)",
+    "note": "Target Queue: NetOps (LAN Coordinator)\nAsset Tag / Serial: {asset_id} / {serial_num}\nRoom / Cart: [ENTER ROOM / CART]\n\nIssue:\n- Site server, MDF/IDF network switch, or critical campus network infrastructure is offline/unreachable.\n\nOn-site Verification Completed:\n- Physically inspected MDF/IDF rack power, UPS status, and switch/server indicator LEDs\n- Verified uplink fiber/copper transceiver link lights and tested local ping/gateway reachability\n- Confirmed outage affects multiple classrooms/campus services\n- Verified rack/UPS power status and escalated site details to NetOps/LAN Coordinator"
   }
 }
