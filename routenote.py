@@ -45,7 +45,8 @@ def dialog_box(queue_name):
     # Asset ID entry
     asset_entry = ttk.Entry(box)
     asset_entry.place(x=85, y=60)
-    asset_entry.focus_set()
+    asset_entry.bind("<Return>", lambda e: serial_entry.focus_set())
+    asset_entry.bind("<KP_Enter>", lambda e: serial_entry.focus_set())
     
     # Serial Number text
     serial_text = ttk.Label(box, text="Serial Number:")
@@ -73,6 +74,8 @@ def dialog_box(queue_name):
     cancel_btn = ttk.Button(box, command=on_cancel, text="Cancel", width=7)
     cancel_btn.place(x=70, y=155)
     
+    serial_entry.bind("<Return>", on_confirm)
+    serial_entry.bind("<KP_Enter>", on_cancel)
     box.focus_force()
     box.mainloop()
     return result
@@ -95,7 +98,7 @@ def paste_template(trigger, template_note, asset, serial):
         time.sleep(0.05)
     
     keyboard.send("ctrl+v")
-    time.sleep(0.4)
+    time.sleep(0.75)
     pyperclip.copy(old_clipboard)
     
 def live_listener(templates):
