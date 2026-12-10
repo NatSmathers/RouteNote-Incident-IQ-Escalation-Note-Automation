@@ -2,16 +2,30 @@ import tkinter as tk
 from tkinter import ttk
 import json
 from pathlib import Path
-import sys
+import ctypes, sys
 import queue
 import time
 import pyperclip
 import keyboard
+import shutil
+
+_mutex = ctypes.windll.kernel32.CreateMutexW(None, False, "Global\\RouteNoteSingleInstanceMutex")
+if ctypes.windll.kernel32.GetLastError() == 183:
+    sys.exit(0)
 
 def home_folder():
-    file = Path(__file__).resolve()
-    file_folder = file.parent
-    return file_folder
+    if getattr(sys, "frozen", False):
+        file_folder = Path.home() / "RouteNote"
+        file_folder.mkdir(parents=True, exist_ok=True)
+        user_templates = file_folder / "templates.json"
+        if not user_templates.exists():
+            bundled_templates = Path(sys._MEIPASS) / "templates.json"
+            shutil.copy2(bundled_templates, user_templates)
+        return file_folder
+    else:
+        file = Path(__file__).resolve()
+        file_folder = file.parent
+        return file_folder
     
 def load_templates(config_path):
     with config_path.open("r", encoding="utf-8") as f:
@@ -144,3 +158,4 @@ if __name__ == "__main__":
     file_path = home_folder() / "templates.json"
     templates = load_templates(file_path)
     live_listener(templates)
+
