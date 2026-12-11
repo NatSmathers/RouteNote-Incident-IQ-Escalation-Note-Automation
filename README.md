@@ -1,6 +1,6 @@
 # RouteNote — Incident IQ Escalation Note Automation
 
-A lightweight Windows desktop text-expander built in Python for Polk County Public Schools Network Managers. Type a queue trigger anywhere (such as inside Incident IQ), enter or scan the device's **Asset ID** and **Serial Number** in the pop-up prompt, and RouteNote automatically pastes a standardized escalation note into your ticket.
+A lightweight Windows desktop text-expander built in Python for Polk County Public Schools Network Managers. Type a queue trigger anywhere in the comment box (such as inside Incident IQ), enter or scan the device's **Asset ID** and **Serial Number** in the pop-up prompt, and RouteNote automatically pastes a standardized escalation note into your ticket.
 
 ## Quick Start (No Python Required)
 
